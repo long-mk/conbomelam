@@ -1,0 +1,39 @@
+-- ========================================================================
+-- Flyway Baseline Migration: V4_0__baseline_schema.sql
+-- Hệ thống: Quản lý Đào tạo & Học phí theo học chế Tín chỉ (v4)
+-- Ghi chú: File này đại diện cho Baseline Schema v4 của cơ sở dữ liệu hiện hữu.
+-- Với cấu hình baseline-on-migrate=true, Flyway trên môi trường có sẵn
+-- sẽ không chạy lại script này mà đánh dấu 4.0 là mốc cơ sở an toàn.
+-- ========================================================================
+
+-- Schema v4 bao gồm 30 bảng:
+-- 1. FACULTY
+-- 2. MAJOR
+-- 3. COHORT
+-- 4. TEACHER
+-- 5. CLASS
+-- 6. STUDENT
+-- 7. APP_USER
+-- 8. ROLE
+-- 9. USER_ROLE
+-- 10. SUBJECT
+-- 11. CURRICULUM
+-- 12. CURRICULUM_DETAIL
+-- 13. PREREQUISITE_SUBJECT
+-- 14. SEMESTER
+-- 15. REGISTRATION_PERIOD
+-- 16. PERIOD_COHORT
+-- 17. PERIOD_MAJOR
+-- 18. ROOM
+-- 19. COURSE_SECTION
+-- 20. CLASS_SCHEDULE
+-- 21. STUDENT_COURSE_HISTORY
+-- 22. ENROLLMENT
+-- 23. REGISTRATION_AUDIT_LOG
+-- 24. TUITION_RATE
+-- 25. STUDENT_TUITION
+-- 26. TUITION_CHARGE
+-- 27. TUITION_DISCOUNT
+-- 28. RECEIPT
+-- 29. PAYMENT_ALLOCATION
+-- 30. NOTIFICATION
